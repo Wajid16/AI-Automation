@@ -71,16 +71,15 @@
 ```
 AI-Automation/
 └── Customer-Support/
-    └── Shopify-Customer-Support/
-        └── WISMO-Agent/
-            ├── workflow/
-            │   └── wismo-agent.n8n.json
-            ├── prompts/
-            │   └── system-prompt.md
-            ├── architecture/
-            │   └── wismo-agent-diagram.png
-            ├── setup-guide.md
-            └── README.md
+    └── shopify-wismo-agent/
+        ├── workflow/
+        │   └── wismo-agent.n8n.json
+        ├── prompts/
+        │   └── system-prompt.md
+        ├── architecture/
+        │   └── wismo-agent-diagram.png
+        ├── setup-guide.md
+        └── README.md
 ```
 
 ---
